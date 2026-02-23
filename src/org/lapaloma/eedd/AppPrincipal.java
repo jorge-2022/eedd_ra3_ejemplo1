@@ -23,13 +23,13 @@ public class AppPrincipal {
         empleado.mostrarDetalles();
 
         // Creamos un desarrollador y lo mostramos
-        Desarrollador desarrollador = new Desarrollador("María", "Desarrollo", "Java");
+        Desarrollador desarrollador = new Desarrollador(null, "Desarrollo", "Java");
         desarrollador.mostrarDetalles();
 
         // Creamos un gerente y lo mostramos
         Gerente gerente = new Gerente("Carlos", "Gerencia", "Desarrollo de Producto");
         gerente.mostrarDetalles();
-
+        
 
     }
 
